@@ -1,8 +1,8 @@
 Game servers will broadcast their status on the game's Redis channel. This way hub servers can discover them and send players to them.
 Game hub servers will broadcast their status on a shared channel. This way the Exorath hub server can discover these game hubs and send players to them.
 ## Game Discovery message
-The message is posted on a channel with the name of the _<game_id>_ provided by the GameHubProvider.
-The key is _gameservers.<bungee_id>_ and an example of the value is provided here:
+The message is posted on a channel with the name of the _%game_id%_ provided by the GameHubProvider.
+The key is _gameservers.%bungee_id%_ and an example of the value is provided here:
 ```json
 {  
    "bungee":"spigot_1",
@@ -28,7 +28,7 @@ The key is _gameservers.<bungee_id>_ and an example of the value is provided her
 ```
 ## Hub Discovery message
 The message is posted on a channel with the name __hubs__.
-The key is _hubservers.<game_id>_ and an example of the value is provided here:
+The key is _hubservers.%game_id%_ and an example of the value is provided here:
 ```json
 {  
    "bungee":"spigot_2",
