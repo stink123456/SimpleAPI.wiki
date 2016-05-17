@@ -15,13 +15,37 @@ The key is _gameservers.<bungee_id>_ and an example of the value is provided her
          "uuid":"6ba514c4-d6b0-418f-9c76-6bb5da4bc623"
       },
       {  
-         "name":"toonsev",
+         "name":"Notch",
          "uuid":"c8547db1-0d99-45b0-b9d1-14be0711a8a3"
       }
    ],
    "extra":[  
       "Map: Snowdown Showdown",
       "",
+      "VIP DOUBLE XP ENABLED!"
+   ]
+}
+```
+## Hub Discovery message
+The message is posted on a channel with the name __hubs__.
+The key is _hubservers.<game_id>_ and an example of the value is provided here:
+```json
+{  
+   "bungee":"spigot_2",
+   "joinable":true,
+   "maxplayers":90,
+   "players":[  
+      {  
+         "name":"toonsev",
+         "uuid":"6ba514c4-d6b0-418f-9c76-6bb5da4bc623"
+      },
+      {  
+         "name":"Notch",
+         "uuid":"c8547db1-0d99-45b0-b9d1-14be0711a8a3"
+      }
+   ],
+   "extra":[  
+      "NEW UPDATE",
       "VIP DOUBLE XP ENABLED!"
    ]
 }
