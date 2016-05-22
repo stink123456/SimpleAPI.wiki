@@ -35,7 +35,7 @@ Game hub servers will broadcast their status on a shared channel. This way the E
 ```json
 {  
    "expire": 60
-   "hubserver":
+   "hubserver":{
      "bungee":"spigot_2",
      "joinable":true,
      "maxplayers":90,
