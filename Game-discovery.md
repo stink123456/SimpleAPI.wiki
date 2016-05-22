@@ -1,5 +1,6 @@
-Game servers will broadcast their status on the game's Redis channel. This way hub servers can discover them and send players to them.
-Game hub servers will broadcast their status on a shared channel. This way the Exorath hub server can discover these game hubs and send players to them.
+For HubServers to discover their Game type's GameServers, GameServers publish their status on a game specific channel.
+
+For the Exorath Hubs to discover HubServers, HubServers publish their status on a channel.
 ## Game Discovery message
 * Message published on channel: _gameservers.%bungee_id%_ 
 * Message:
